@@ -1,0 +1,6 @@
+venv/ 
+venv_mp/ 
+.gradio/ 
+__pycache__/ 
+*.pyc 
+.env 
